@@ -1,0 +1,33 @@
+﻿@model IEnumerable<Zain.Models.customer_account>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Create">Create New</a>
+</p>
+<table>
+    <thead>
+        <tr>
+            <th>Mobile No</th>
+            <th>Balance</th>
+            <th>Status</th>
+            <th>Account Type</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in Model)
+        {
+            <tr>
+                <td>@account.mobileNo</td>
+                <td>@account.balance</td>
+                <td>@account.status</td>
+                <td>@account.account_type</td>
+            </tr>
+        }
+    </tbody>
+</table>
+

@@ -1,0 +1,43 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Click below to access the admin login page:</p>
+
+    <a href="/Home/AdminLogin" class="btn btn-primary">Go to Admin Login</a>
+    <a href="/Home/Login" class="btn btn-primary">Login As A Customer</a>
+</div>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mobile No</th>
+            <th>Password</th>
+            <th>Balance</th>
+            <th>Account Type</th>
+            <th>Status</th>
+            <th>Points</th>
+            <th>Start Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @{
+        if(Model != null)
+        {
+            @foreach (var account in Model)
+            {
+                <tr>
+                    <td>@account.MobileNo</td>
+                    <td>@account.Password</td>
+                    <td>@account.Balance</td>
+                    <td>@account.AccountType</td>
+                    <td>@account.Status</td>
+                    <td>@account.Points</td>
+                    <td>@account.StartDate.ToString("yyyy-MM-dd")</td>
+                </tr>
+            }
+        }
+        }
+    </tbody>
+</table>

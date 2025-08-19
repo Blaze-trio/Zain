@@ -1,0 +1,26 @@
+﻿@model IEnumerable<Zain.Models.ViewPhysicalStoreVouchers> 
+
+<h2>Physical Store Vouchers</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Shop ID</th>
+            <th>Address</th>
+            <th>Working Hours</th>
+            <th>Voucher ID</th>
+            <th>Value</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var voucher in Model)
+        {
+            <tr>
+                <td>@voucher.shopID</td>
+                <td>@voucher.address</td>
+                <td>@voucher.working_hours</td>
+                <td>@voucher.voucherID</td>
+                <td>@voucher.value</td>
+            </tr>
+        }
+    </tbody>
+</table>

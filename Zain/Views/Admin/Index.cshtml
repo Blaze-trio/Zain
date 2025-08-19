@@ -1,0 +1,324 @@
+﻿
+@model AdminDashboard
+    @{
+    ViewData["Title"] = "Customer Accounts";
+    }
+
+    <h2>Admin View</h2>
+<h2>Customer Profiles</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Mobile Number</th>
+                <th>Account Type</th>
+                <th>Status</th>
+                <th>Start Date</th>
+                <th>Balance</th>
+                <th>Points</th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var account in Model.CustomerAccounts)
+
+        {
+            <tr>
+                <td>@account.mobileNo</td>
+                <td>@account.account_type</td>
+                <td>@account.status</td>
+                <td>@(account.start_date.ToString("yyyy-MM-dd") ?? "N/A")</td>
+                <td>@account.balance</td>
+                <td>@account.points</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+<h2>Physical Stores and Vouchers</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Shop ID</th>
+                <th>Address</th>
+                <th>Working Hours</th>
+                <th>Voucher ID</th>
+                <th>Value</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var voucher in Model.Vouchers)
+        {
+            <tr>
+                <td>@voucher.shopID</td>
+                <td>@voucher.address</td>
+                <td>@voucher.working_hours</td>
+                <td>@voucher.voucherID</td>
+                <td>@voucher.value</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+<h2>Resolved Tickets</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Ticket ID</th>
+            <th>Mobile Number</th>
+            <th>Issue Description</th>
+            <th>Priority Level</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var ticket in Model.Tickets)
+
+        {
+            <tr>
+                <td>@ticket.ticketID </td>
+                <td>@ticket.mobileNo </td>
+                <td>@ticket.issue_description </td>
+                <td>@ticket.priority_level </td>
+                <td>@ticket.status </td>
+            </tr>
+        }
+    </tbody>
+</table>
+<h2>Customer Wallet</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Wallet ID</th>
+            <th>Current Balance</th>
+            <th>Currency</th>
+            <th>Last Modified Date</th>
+            <th>National ID</th>
+            <th>Mobile No</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+        </tr>
+
+    </thead>
+    <tbody>
+        @foreach (var wallet in Model.ViewCustomerWallets)
+        {
+            <tr>
+                <td>@wallet.walletID</td>
+                <td>@wallet.current_balance</td>
+                <td>@wallet.currency</td>
+                <td>@wallet.last_modified_date</td>
+                <td>@wallet.nationalID</td>
+                <td>@wallet.mobileNo</td>
+                <td>@wallet.first_name</td>
+                <td>@wallet.last_name</td>
+            </tr>
+        }
+
+    </tbody>
+</table>
+<h2>Account Plan Results</h2>
+@if (Model.AccountUsageResults != null && Model.AccountUsageResults.Any())
+
+{
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mobile No</th>
+            <th>Pass</th>
+            <th>Account Type</th>
+            <th>Start Date</th>
+            <th>Status</th>
+            <th>Points</th>
+            <th>National ID</th>
+            <th>Plan ID</th>
+            <th>Plan Name</th>
+            <th>Plan Price</th>
+            <th>SMS Offered</th>
+            <th>Minutes Offered</th>
+            <th>Data Offered</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model.AccountPlanResults)
+
+        {
+            <tr>
+                <td>@item.mobileNo</td>
+                <td>@item.pass</td>
+                <td>@item.balance</td>
+                <td>@item.account_type</td>
+                <td>@item.start_date</td>
+                <td>@item.status</td>
+                <td>@item.points</td>
+                <td>@item.nationalID</td>
+                <td>@item.planId</td>
+                <td>@item.name</td>
+                <td>@item.price</td>
+                <td>@item.SMS_offered</td>
+                <td>@item.minutes_offered</td>
+                <td>@item.data_offered</td>
+                <td>@item.description</td>
+            </tr>
+        }
+    </tbody>
+</table>
+}
+
+
+
+else if (Model.AccountUsageResults != null)
+
+
+
+{
+    <p>No data found for the given inputs.</p>
+}
+<!-- Account Usage Plan Section -->
+<h3>Account Usage Plan</h3>
+<form asp-action="UsageSearch" method="post">
+    <div>
+        <label>Mobile Number:</label>
+        <input type="text" name="mobileNo" required />
+    </div>
+    <div>
+        <label>Start Date:</label>
+        <input type="date" name="startDate" required />
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+@if (Model.AccountUsageResults != null && Model.AccountUsageResults.Any())
+
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Plan ID</th>
+                <th>Total Data</th>
+                <th>Total Minutes</th>
+                <th>Total SMS</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var usage in Model.AccountUsageResults)
+
+            {
+                <tr>
+                    <td>@usage.planID</td>
+                    <td>@usage.total_data</td>
+                    <td>@usage.total_mins</td>
+                    <td>@usage.total_SMS</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+else if (Model.AccountUsageResults != null)
+
+{
+    <p>No data found for the given inputs.</p>
+}
+<!-- Account Plan Date Section -->
+<h3>Account Plan Date</h3>
+<form asp-action="PlanDateSearch" method="post">
+    <div>
+        <label>Sub Date:</label>
+        <input type="date" name="sub_date" required />
+    </div>
+    <div>
+        <label>Plan ID:</label>
+        <input type="number" name="plan_id" required />
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+@if (Model.AccountPlandateResults != null && Model.AccountPlandateResults.Any())
+{
+    <table>
+        <thead>
+            <tr>
+                <th>mobileNo</th>
+                <th>planID</th>
+                <th>name</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var usage in Model.AccountPlandateResults)
+
+            {
+                <tr>
+                    <td>@usage.mobileNo</td>
+                    <td>@usage.planID</td>
+                    <td>@usage.name</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (Model.AccountPlandateResults != null)
+{
+    <p>No data found for the given inputs.</p>
+}
+
+<h3>Execute Benefits Account Procedure</h3>
+<form asp-action="BenefitsAccount" method="post">
+    <div>
+        <label>Mobile Number:</label>
+        <input type="text" name="mobileNum" required />
+    </div>
+    <div>
+        <label>Plan ID:</label>
+        <input type="number" name="planId" required />
+    </div>
+    <button type="submit">Execute</button>
+</form>
+
+@if (ViewBag.Message != null)
+
+{
+    <p>@ViewBag.Message</p>
+}
+
+<h3>Account SMS Offers</h3>
+<form asp-action="SMSOffersSearch" method="post">
+    <div>
+        <label>Mobile Number:</label>
+        <input type="text" name="mobileNum" required />
+    </div>
+    <button type="submit">Search</button>
+</form>
+
+@if (Model.AccountSMSOffersResults != null && Model.AccountSMSOffersResults.Any())
+
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Offer ID</th>
+                <th>Benefit ID</th>
+                <th>Internet Offered</th>
+                <th>SMS Offered</th>
+                <th>Minutes Offered</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var offer in Model.AccountSMSOffersResults)
+
+            {
+                <tr>
+                    <td>@offer.offerID</td>
+                    <td>@offer.benefitID</td>
+                    <td>@offer.internet_offered</td>
+                    <td>@offer.SMS_offered</td>
+                    <td>@offer.minutes_offered</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+else if (Model.AccountSMSOffersResults != null)
+
+{
+    <p>No data found for the given mobile number.</p>
+}
+

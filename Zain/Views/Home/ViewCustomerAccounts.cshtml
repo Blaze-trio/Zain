@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Zain.Models.customer_account>
+
+@{
+    ViewData["Title"] = "Customer Accounts";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Mobile No</th>
+            <th>Password</th>
+            <th>Balance</th>
+            <th>Account Type</th>
+            <th>Status</th>
+            <th>Points</th>
+            <th>Start Date</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var account in Model)
+
+        {
+            <tr>
+                <td>@account.mobileNo</td>
+                <td>@account.pass</td>
+                <td>@account.balance</td>
+                <td>@account.account_type</td>
+                <td>@account.status</td>
+                <td>@account.points</td>
+                <td>@account.start_date.ToString("yyyy-MM-dd")</td>
+            </tr>
+        }
+    </tbody>
+</table>

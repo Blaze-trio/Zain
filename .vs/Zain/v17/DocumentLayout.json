@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\controllers\\customer_accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\controllers\\customer_accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\controllers\\viewallphysicalshopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\controllers\\viewallphysicalshopcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\models\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\models\\admindashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Trioj\\OneDrive\\Desktop\\Milestone 2 implementation -Final.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\models\\account_sms_offersresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\models\\account_sms_offersresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\models\\accountplanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\models\\accountplanresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\models\\customer_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\models\\customer_account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|c:\\users\\trioj\\onedrive\\desktop\\zain\\zain\\zain\\models\\service_plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4517B26-C772-4E01-9287-F4E640F89C83}|Zain\\Zain.csproj|solutionrelative:zain\\models\\service_plan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Trioj\\OneDrive\\Desktop\\Milestone 2 implementation -Final.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Milestone 2 implementation -Final.sql ",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Milestone 2 implementation -Final.sql",
+              "RelativeDocumentMoniker": "..\\..\\Milestone 2 implementation -Final.sql",
+              "ToolTip": "Milestone 2 implementation -Final.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2024-12-01T11:20:41.355Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Zain\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Zain\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAHcAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:26:55.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "customer_accountController.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\customer_accountController.cs",
+              "RelativeDocumentMoniker": "Zain\\Controllers\\customer_accountController.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\customer_accountController.cs",
+              "RelativeToolTip": "Zain\\Controllers\\customer_accountController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwCAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:20:51.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Zain\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Zain\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:14:22.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Zain\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Zain\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIgAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-30T19:38:16.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Zain\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Zain\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAAABkBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-01T21:04:07.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "viewAllPhysicalShopController.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\viewAllPhysicalShopController.cs",
+              "RelativeDocumentMoniker": "Zain\\Controllers\\viewAllPhysicalShopController.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Controllers\\viewAllPhysicalShopController.cs",
+              "RelativeToolTip": "Zain\\Controllers\\viewAllPhysicalShopController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:41:47.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminDashboard.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\AdminDashboard.cs",
+              "RelativeDocumentMoniker": "Zain\\Models\\AdminDashboard.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\AdminDashboard.cs",
+              "RelativeToolTip": "Zain\\Models\\AdminDashboard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:13:45.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Account_SMS_OffersResult.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\Account_SMS_OffersResult.cs",
+              "RelativeDocumentMoniker": "Zain\\Models\\Account_SMS_OffersResult.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\Account_SMS_OffersResult.cs",
+              "RelativeToolTip": "Zain\\Models\\Account_SMS_OffersResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T08:13:42.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccountPlanResult.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\AccountPlanResult.cs",
+              "RelativeDocumentMoniker": "Zain\\Models\\AccountPlanResult.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\AccountPlanResult.cs",
+              "RelativeToolTip": "Zain\\Models\\AccountPlanResult.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-03T07:31:28.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "customer_account.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\customer_account.cs",
+              "RelativeDocumentMoniker": "Zain\\Models\\customer_account.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\customer_account.cs",
+              "RelativeToolTip": "Zain\\Models\\customer_account.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-30T19:42:26.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Service_Plan.cs",
+              "DocumentMoniker": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\Service_Plan.cs",
+              "RelativeDocumentMoniker": "Zain\\Models\\Service_Plan.cs",
+              "ToolTip": "C:\\Users\\Trioj\\OneDrive\\Desktop\\Zain\\Zain\\Zain\\Models\\Service_Plan.cs",
+              "RelativeToolTip": "Zain\\Models\\Service_Plan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-01T16:22:12.228Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
